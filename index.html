@@ -31,7 +31,11 @@ nav .wrap{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);ma
 nav a.l{text-decoration:none;font-size:15px;color:var(--mute);padding:10px 2px}
 nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 nav a.cta{background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:999px}
-@media(max-width:560px){nav a.l{display:none}}
+@media(max-width:560px){
+  nav .wrap{justify-content:space-between;gap:8px;padding:12px}
+  nav .mark,nav a.cta{display:none}
+  nav a.l{display:block;padding:8px 0;font-size:13px;white-space:nowrap}
+}
 @media(max-width:860px){
   nav .wrap{gap:8px 12px;padding:12px 16px}
   nav a.l{font-size:14px;white-space:nowrap}
